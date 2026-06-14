@@ -62,8 +62,8 @@ Approximate an unknown discrete-time system using a causal FIR filter of order (
 ### Recursive Least Squares (RLS)
 
 * Implemented adaptive RLS filtering.
-* Evaluated multiple forgetting factors ((\lambda)).
-* Selected the optimal (\lambda) based on steady-state MSE.
+* Evaluated multiple forgetting factors ($\lambda$).
+* Selected the optimal ($\lambda$) based on steady-state MSE.
 
 ## Analysis Performed
 
@@ -75,7 +75,7 @@ Approximate an unknown discrete-time system using a causal FIR filter of order (
 ## Key Findings
 
 * RLS consistently achieved lower steady-state error than SDAF.
-* Optimal forgetting factor was approximately (\lambda = 0.99).
+* Optimal forgetting factor was approximately ($\lambda$ = 0.99).
 * Filter order (p = 5) provided a good trade-off between accuracy and stability.
 
 ---
