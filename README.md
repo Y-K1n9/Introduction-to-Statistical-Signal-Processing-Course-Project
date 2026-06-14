@@ -142,26 +142,48 @@ using a two-dimensional parameter sweep.
 
 # Repository Structure
 
+## Repository Structure
+
 ```text
 .
-├── Problem1/
-│   ├── ECG Denoising Scripts
-│   └── ALE + NLMS Implementation
+├── Q1
+│   ├── Q1.m
+│   ├── Signal1a.mat
+│   └── Signal1b.mat
 │
-├── Problem2/
-│   ├── SDAF Implementation
-│   ├── RLS Implementation
-│   └── System Identification Analysis
+├── Q2
+│   ├── q2.m
+│   ├── Signal2.mat
+│   ├── Part1_SDAF.png
+│   ├── Part2_Lambda_Analysis.png
+│   ├── Part3_Coefficients_vs_Time.png
+│   ├── Part4_Accuracy_vs_Time.png
+│   └── Part5_Accuracy_vs_FilterOrder.png
 │
-├── Problem3/
-│   ├── NLMS AR Predictor
-│   └── Audio Compression Analysis
-│
-├── Report/
-│   └── Final Project Report
+├── Q3
+│   ├── Q3.m
+│   ├── run_nlms.m
+│   ├── Signal3.wav
+│   ├── Q3(a).png
+│   └── Q3(b).png
 │
 └── README.md
 ```
+
+### Folder Description
+
+#### Q1 – ECG Denoising using ALE
+
+Contains MATLAB implementation of Adaptive Line Enhancement (ALE) using NLMS for denoising two noisy ECG signals without an external noise reference.
+
+#### Q2 – System Identification using SDAF and RLS
+
+Contains implementations of Wiener-Hopf (SDAF) and Recursive Least Squares (RLS) algorithms for approximating an unknown system. Includes generated plots for coefficient evolution, learning curves, and approximation accuracy analysis.
+
+#### Q3 – Audio Compression using AR Modeling
+
+Contains NLMS-based autoregressive prediction framework for audio compression along with compression gain analysis and parameter studies on segmentation and training percentage.
+
 
 ---
 
